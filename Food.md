@@ -1,3 +1,11 @@
+## Problem
+Per every individual present on campus, time is of the essence. Packed with voluminous assignments to complete, social lifestyles to perform as well as other responsibilities to execute, one cannot waste the little time s/he has. However, the ASC Cafeteria, Big Ben defied the stipulated time we set to spend at the cafeteria. Take Kofi for instance. Kofi is a final year student pressed with time and needs to get his food quickly without joining a long queue or waiting in a loud environment when he could be working on his final year project gradually.
+
+## Where does Genese come in?
+At Genese we asked ourselves, “How might we help Kofi order his daily meals and simultaneously attend to other responsibilities?” Thus the birth of FOOD©.
+FOOD© is an online platform that allows users to order meals from their preferred cafeteria(currently alpha version supplies meals from BigBen) right on their smart devices and as well have the option to have it delivered to them or ping them when the food is ready without having to waste much time waiting for ones meal to be ready. On our platform, you can order your favorite meal, add snacks, beverages and water on the side. The combination of a meal is left to your imagination. The cool feature of our application is to allow fellow food users deliver your food to you. Dwelling at Columbiana, Charlot, Dufie or anywhere on campus, no worries, our algorithm will match you to fellow food users near your location and have them deliver your meal to you at a fee.
+
+## Functionalities
 1. If someone is using the application for the first time they would have to register .
 2. The user would have to login, to login you would have to use your ID and password.
 3. Depending on your role, you would be taken to the application page, vendor page or admin page.
